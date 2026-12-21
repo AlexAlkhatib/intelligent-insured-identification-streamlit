@@ -1,25 +1,22 @@
-# 🎈 Blank app template
+# 🫆 Intelligent Insured Identification
 
-A simple Streamlit app template for you to modify!
+Application Streamlit qui estime, avec une régression logistique, si un assuré est identifié ou non à partir de son dossier.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+## Dépendances
 
-### How to run it on your own machine
+Voir `requirements.txt` : streamlit, pandas, numpy, matplotlib, seaborn, scipy, scikit-learn (1.10 ou plus), joblib.
 
-Prerequisite: install `uv` if you don't already have it.
+## Lancer l'application
 
 ```
-$ curl -LsSf https://astral.sh/uv/install.sh | sh
+pip install -r requirements.txt
+streamlit run streamlit_app.py
 ```
 
-1. Sync the dependencies
+Application en ligne : https://intelligent-insured-identification.streamlit.app
 
-   ```
-   $ uv sync
-   ```
+## Déploiement (Streamlit Community Cloud)
 
-2. Run the app
-
-   ```
-   $ uv run streamlit run streamlit_app.py
-   ```
+1. Colle le contenu de `streamlit_app.py` dans le fichier `streamlit_app.py` du dépôt GitHub.
+2. Colle le contenu de `requirements.txt` dans le fichier `requirements.txt` du dépôt GitHub.
+3. Le fichier `old/data/dataset.csv` doit rester présent sur la branche `main` du dépôt `intelligent-insured-identification`.

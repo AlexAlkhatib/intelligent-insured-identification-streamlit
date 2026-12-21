@@ -1,11 +1,18 @@
 [project]
-name = "blank-app-template"
+name = "intelligent-insured-identification-streamlit"
 version = "0.1.0"
-description = "A simple Streamlit app template."
+description = "Application Streamlit d'estimation du statut d'identification des assurés."
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.10"
 dependencies = [
     "streamlit>=1.61.1",
+    "pandas>=2.2",
+    "numpy>=2.0",
+    "matplotlib>=3.9",
+    "seaborn>=0.13",
+    "scipy>=1.11",
+    "scikit-learn>=1.10",
+    "joblib>=1.4",
 ]
 
 [tool.uv]
